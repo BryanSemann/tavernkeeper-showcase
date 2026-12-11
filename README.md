@@ -8,10 +8,9 @@
 [![Riverpod](https://img.shields.io/badge/State-Riverpod%203-00A8E8)](https://riverpod.dev)
 [![Firebase Hosting](https://img.shields.io/badge/Hosting-Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com)
 [![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![Release](https://img.shields.io/github/v/release/BryanSemann/tavernkeeper-releases?label=Latest%20Release)](https://github.com/BryanSemann/tavernkeeper-releases/releases/latest)
-[![Platforms](https://img.shields.io/badge/Platforms-Web%20%7C%20Android%20%7C%20iOS-6E40C9)](#download--installation)
+[![Platforms](https://img.shields.io/badge/Platforms-Web%20%7C%20Android%20%7C%20iOS-6E40C9)](#product-overview)
 
-> **Note for Recruiters & Reviewers:** The TavernKeeper source code is maintained in a private repository. This public repository serves as the **official technical showcase** and **automated release distribution hub** (Android `.apk` & iOS `.ipa` built via GitHub Actions).
+> **Note for Recruiters & Reviewers:** The TavernKeeper source code is maintained in a private repository. This public repository serves as a **public architecture, product, and engineering case study** for a private project under active development.
 
 ---
 
@@ -118,21 +117,14 @@ flowchart LR
   - `delete-account`: Secure account deletion workflow.
   - `image-search`: CORS-safe authenticated proxy with strict MIME type and 50 MB size validation before media ingestion.
   - `improv-suggest`: AI-assisted GM improvisation support.
-- **Multi-Platform CI/CD Pipeline:** Automated PR quality & DB security gates → Firebase Hosting PR preview channels → Production Web deployment → Automated Android `.apk` and macOS-built iOS `.ipa` release publishing mirrored to this repository.
+- **Multi-Platform CI/CD Pipeline:** Automated PR quality & DB security gates → Firebase Hosting PR preview channels → Production Web deployment → Automated multi-platform builds (Web, Android, iOS).
 - **AI-Native Engineering (AI-DLC):** Structured Architect-Worker orchestration (`AGENTS.md`), strict branch/PR enforcement via `.githooks/pre-push`, and mandatory sandbox-before-production rollout.
 
 ---
 
-## Download & Installation
+## About This Showcase
 
-Grab the latest pre-built binaries from the [**Releases Page**](https://github.com/BryanSemann/tavernkeeper-releases/releases/latest) (current: **`v1.1.0`**):
-
-- **Android:** [`tavernkeeper.apk`](https://github.com/BryanSemann/tavernkeeper-releases/releases/download/v1.1.0/tavernkeeper.apk)
-  1. Download the `.apk` file on your Android device.
-  2. Enable *Install unknown apps* for your browser/file manager if prompted, then tap to install.
-- **iOS (Unsigned `.ipa`):** [`tavernkeeper-ios.ipa`](https://github.com/BryanSemann/tavernkeeper-releases/releases/download/v1.1.0/tavernkeeper-ios.ipa)
-  1. Download the unsigned `.ipa` package.
-  2. Sideload/sign using **AltStore**, **Sideloadly**, or **Xcode** with your Apple Developer certificate.
+This repository serves strictly as a **public architecture, product, and engineering case study** for **TavernKeeper**, a private project currently under active development. Inquiries, technical discussions, or live walkthroughs are welcome via [LinkedIn](https://linkedin.com/in/bryan-semann).
 
 ---
 
